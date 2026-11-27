@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-flink"
+version = "0.1.0"
+category = "bigdata"
+description = "SigmaOS Apache Flink — stateful stream & batch processing engine"
