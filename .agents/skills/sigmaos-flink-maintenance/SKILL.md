@@ -1,6 +1,6 @@
 ---
 name: sigmaos-flink-maintenance
-description: Maintain SigmaOS-flink (system): SigmaOS Apache Flink — stateful stream & batch processing engine
+description: "Maintain SigmaOS-flink (system): SigmaOS Apache Flink — stateful stream & batch processing engine"
 ---
 
 # SigmaOS-flink Maintenance & Parity Skill
