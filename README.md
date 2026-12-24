@@ -1,6 +1,6 @@
 # SigmaOS-flink
 
-- **Description:** SigmaOS Apache Flink — stateful stream & batch processing engine
+- **Description:** Apache Flink — stateful stream & batch processing engine
 - **Language:** Rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~384 non-empty LOC
 - **Tests:** inline/unit tests detected

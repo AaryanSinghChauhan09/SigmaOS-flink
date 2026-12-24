@@ -2,7 +2,7 @@
 name = "SigmaOS-flink"
 version = "0.1.0"
 category = "Applications"
-description = "SigmaOS Apache Flink — stateful stream & batch processing engine"
+description = "Apache Flink — stateful stream & batch processing engine"
 language = "rust"
 license = "GPL-3.0-or-later"
 

@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS Apache Flink — stateful stream & batch processing engine
+- **Description:** Apache Flink — stateful stream & batch processing engine
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-flink` · Version `0.1.0` · Kind `app_integration` · Category `bigdata`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

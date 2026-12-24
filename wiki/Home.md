@@ -1,10 +1,10 @@
 # SigmaOS-flink
 
-SigmaOS Apache Flink — stateful stream & batch processing engine
+Apache Flink — stateful stream & batch processing engine
 
 ## Overview
 
-`SigmaOS-flink` — SigmaOS Apache Flink — stateful stream & batch processing engine. It follows the fleet-wide
+`SigmaOS-flink` — Apache Flink — stateful stream & batch processing engine. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

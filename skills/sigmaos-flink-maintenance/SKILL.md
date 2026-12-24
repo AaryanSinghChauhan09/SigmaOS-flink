@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-flink` code, tests, manifests, or doc
 |-------|-------|
 | **Name** | `SigmaOS-flink` |
 | **Kebab** | `flink` |
-| **Description** | SigmaOS Apache Flink — stateful stream & batch processing engine |
+| **Description** | Apache Flink — stateful stream & batch processing engine |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | bigdata |

@@ -1,6 +1,6 @@
 # SigmaOS-flink Component Wiki
 
-SigmaOS Apache Flink — stateful stream & batch processing engine
+Apache Flink — stateful stream & batch processing engine
 
 ## Overview
 
